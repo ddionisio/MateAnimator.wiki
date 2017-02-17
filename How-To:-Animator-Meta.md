@@ -36,3 +36,6 @@ Similar to Unity, you can break the meta data to instantiate all its takes, trac
 
 When you want to use this Animator Meta on another object, simply drag the prefab on the "Meta Field" of the Animator Data.  You can edit the Animator Meta's timeline on this object, and saving it will reflect its changes for all other objects that use this meta data.
 
+If you want to debug an issue with the Animator Meta, you can check the track data from the prefab itself.  You can see the target paths used by tracks in the inspector:
+
+![](https://github.com/ddionisio/Wiki/blob/master/MateAnimator/animator_meta_ex_5.PNG)
